@@ -91,7 +91,7 @@ https://github.com/GRimAce11/SwiftL10n.git
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/GRimAce11/SwiftL10n.git", from: "1.2.3"),
+    .package(url: "https://github.com/GRimAce11/SwiftL10n.git", from: "1.3.0"),
 ],
 targets: [
     .target(
