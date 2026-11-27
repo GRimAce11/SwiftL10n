@@ -847,7 +847,7 @@ Use with `--migration-mode strict` to fail the PR build when any new hardcoded s
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/GRimAce11/SwiftL10n.git", from: "1.1.0"),
+    .package(url: "https://github.com/GRimAce11/SwiftL10n.git", from: "1.3.0"),
 ],
 targets: [
     .target(
@@ -1767,7 +1767,7 @@ Generates `i18n.swift` and `Assets.swift` before every compile. No runtime code 
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/GRimAce11/SwiftL10n.git", from: "1.1.0"),
+    .package(url: "https://github.com/GRimAce11/SwiftL10n.git", from: "1.3.0"),
 ],
 targets: [
     .target(
@@ -1787,7 +1787,7 @@ Use this if you need to call the scanning API from your own code (e.g. a CLI too
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/GRimAce11/SwiftL10n.git", from: "1.1.0"),
+    .package(url: "https://github.com/GRimAce11/SwiftL10n.git", from: "1.3.0"),
 ],
 targets: [
     .target(
