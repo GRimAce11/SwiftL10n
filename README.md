@@ -1896,6 +1896,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
+## Support
+
+If this project saves you time, you can support its upkeep.
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/chethannayak)
+
 ## License
 
 SwiftL10n is available under the [MIT License](LICENSE).
